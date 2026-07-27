@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Heart Health Choices | Life's Essential 8</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="My Heart Health Choices home"><span aria-hidden="true">♥</span> My Heart Health Choices</a>
+      <div class="header-actions">
+        <button class="quiet-button" id="languageButton" type="button" aria-pressed="false">Simple words</button>
+        <button class="quiet-button" id="guideButton" type="button" aria-pressed="false">Facilitator guide</button>
+      </div>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="page-title">
+        <div>
+          <p class="eyebrow">A 30-minute small-group activity</p>
+          <h1 id="page-title">Small choices.<br /><em>Connected</em> heart health.</h1>
+          <p class="hero-copy">Explore eight parts of heart health. Then choose one small, realistic step that matters to you.</p>
+          <p class="time-pill">◷ About 30 minutes · Groups of 3-4</p>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <div class="sun"></div>
+          <div class="hill hill-back"></div>
+          <div class="hill hill-front"></div>
+          <div class="heart-mark">♥</div>
+        </div>
+      </section>
+
+      <section class="safety-note" aria-label="Important note">
+        <span aria-hidden="true">i</span>
+        <p>This is a learning activity, not a health test. It does not diagnose, score, or replace care from a health worker.</p>
+      </section>
+
+      <nav class="cycle-nav" aria-label="Learning cycle">
+        <a href="#explore"><b>1</b> Explore <small>8 min</small></a>
+        <a href="#invent"><b>2</b> Invent <small>8 min</small></a>
+        <a href="#apply"><b>3</b> Apply <small>10 min</small></a>
+        <a href="#share"><b>4</b> Share <small>4 min</small></a>
+      </nav>
+
+      <section class="activity-section explore" id="explore" aria-labelledby="explore-title">
+        <div class="section-kicker"><span>01</span> Explore · 8 minutes</div>
+        <h2 id="explore-title">Notice the whole picture</h2>
+        <p class="lead">Look at the eight connected parts of heart health. As a group, talk about what you notice. There are no right or wrong personal answers.</p>
+
+        <div class="eight-grid" aria-label="Life's Essential 8">
+          <button class="essential-card" type="button" data-name="Food" data-detail="The kinds of foods we eat are one part of heart health."><span>🥗</span><b>Food</b></button>
+          <button class="essential-card" type="button" data-name="Movement" data-detail="Being physically active is one part of heart health."><span>🚶</span><b>Movement</b></button>
+          <button class="essential-card" type="button" data-name="No nicotine" data-detail="Avoiding nicotine and secondhand smoke is one part of heart health."><span>🚭</span><b>No nicotine</b></button>
+          <button class="essential-card" type="button" data-name="Sleep" data-detail="Healthy sleep is one part of heart health."><span>🌙</span><b>Sleep</b></button>
+          <button class="essential-card" type="button" data-name="Body weight" data-detail="Healthy body weight is one part of heart health."><span>⚖</span><b>Body weight</b></button>
+          <button class="essential-card" type="button" data-name="Blood fats" data-detail="Healthy levels of blood lipids, sometimes called blood fats, are one part of heart health."><span>🩸</span><b>Blood fats</b></button>
+          <button class="essential-card" type="button" data-name="Blood sugar" data-detail="Healthy blood glucose, sometimes called blood sugar, is one part of heart health."><span>✦</span><b>Blood sugar</b></button>
+          <button class="essential-card selected" type="button" data-name="Blood pressure" data-detail="Healthy blood pressure is one part of heart health."><span>♥</span><b>Blood pressure</b></button>
+        </div>
+
+        <div class="model-box">
+          <div class="model-icon" aria-hidden="true">⚙</div>
+          <div><p class="eyebrow">Our model</p><h3 id="modelTitle">Blood pressure</h3><p id="modelDetail">Healthy blood pressure is one part of heart health.</p></div>
+        </div>
+        <div class="question-card">
+          <p class="prompt-number">Talk together</p>
+          <h3>What do you notice about this picture?</h3>
+          <p>Point to two parts that might be connected to blood pressure. Explain your thinking in your own words.</p>
+          <label for="exploreAnswer">Our group’s idea <span>(optional)</span></label>
+          <textarea id="exploreAnswer" rows="3" placeholder="We noticed that..."></textarea>
+        </div>
+      </section>
+
+      <section class="activity-section invent" id="invent" aria-labelledby="invent-title">
+        <div class="section-kicker"><span>02</span> Invent · 8 minutes</div>
+        <h2 id="invent-title">Build the big idea</h2>
+        <p class="lead">The eight parts are like connected gears. They sit inside real life: family, work, money, food, sleep, care, and the place where we live.</p>
+        <div class="connection-board">
+          <div class="context-cloud">What is possible can be shaped by our daily life and community.</div>
+          <div class="gear-ring" aria-hidden="true"><span>Food</span><span>Move</span><span>Sleep</span><strong>♥<br /><small>BP</small></strong><span>Nicotine</span><span>Sugar</span><span>Fats</span><span>Weight</span></div>
+        </div>
+        <div class="question-card split-card">
+          <div><p class="prompt-number">Choose the best ending</p><h3>Blood pressure and heart health are affected by...</h3></div>
+          <fieldset id="ideaChoices">
+            <label><input type="radio" name="bigIdea" value="one" /> only one health habit.</label>
+            <label><input type="radio" name="bigIdea" value="all" /> connected habits and health factors.</label>
+            <label><input type="radio" name="bigIdea" value="none" /> things we cannot change.</label>
+          </fieldset>
+          <p class="feedback" id="ideaFeedback" aria-live="polite"></p>
+        </div>
+        <div class="question-card">
+          <p class="prompt-number">Say it in your own words</p>
+          <h3>Why might one small change help more than one part of health?</h3>
+          <label for="inventAnswer" class="sr-only">Our answer</label>
+          <textarea id="inventAnswer" rows="3" placeholder="A small change could..."></textarea>
+        </div>
+      </section>
+
+      <section class="activity-section apply" id="apply" aria-labelledby="apply-title">
+        <div class="section-kicker"><span>03</span> Apply · 10 minutes</div>
+        <h2 id="apply-title">Choose one next step</h2>
+        <p class="lead">Think about a made-up person, yourself, or someone you care for. Pick one area that feels possible to focus on now. One step is enough.</p>
+        <div class="decision-tool" id="decisionTool">
+          <div class="choice-step">
+            <p class="eyebrow">Step 1 of 3</p>
+            <h3>Which area feels most possible?</h3>
+            <div class="choice-chips" id="areaChoices"></div>
+          </div>
+          <div class="choice-step">
+            <p class="eyebrow">Step 2 of 3</p>
+            <h3>What could make it easier?</h3>
+            <div class="support-options">
+              <label><input type="checkbox" name="support" value="A family member or friend" /> A family member or friend</label>
+              <label><input type="checkbox" name="support" value="A reminder or routine" /> A reminder or routine</label>
+              <label><input type="checkbox" name="support" value="A local resource" /> A local resource</label>
+              <label><input type="checkbox" name="support" value="A health worker's advice" /> A health worker's advice</label>
+              <label><input type="checkbox" name="support" value="Something else" /> Something else</label>
+            </div>
+          </div>
+          <div class="choice-step">
+            <p class="eyebrow">Step 3 of 3</p>
+            <h3>Make your small-step plan</h3>
+            <label for="planText">This week, I / we could...</label>
+            <textarea id="planText" rows="3" placeholder="For example: talk with a health worker about one question I have."></textarea>
+          </div>
+          <button class="primary-button" id="makePlan" type="button">Make my choice card</button>
+        </div>
+        <article class="choice-card hidden" id="choiceCard" aria-live="polite">
+          <p class="eyebrow">My heart-health choice</p>
+          <h3 id="choiceArea">One small step</h3>
+          <p id="choicePlan"></p>
+          <p class="choice-support" id="choiceSupport"></p>
+          <p class="choice-reminder">A small, possible step can be a good place to start. You can speak with a health worker for personal health advice.</p>
+          <button class="quiet-button" id="printCard" type="button">Print or save this card</button>
+        </article>
+      </section>
+
+      <section class="activity-section share" id="share" aria-labelledby="share-title">
+        <div class="section-kicker"><span>04</span> Share · 4 minutes</div>
+        <h2 id="share-title">Share one learning</h2>
+        <div class="share-prompt"><span aria-hidden="true">💬</span><p>Finish this sentence: <strong>“Blood pressure is one part of heart health. I can start by...”</strong></p></div>
+        <p class="closing">Remember: health is shaped by many connected things. This activity asks you to notice what is possible, not to blame yourself or others.</p>
+      </section>
+
+      <section class="facilitator hidden" id="facilitatorGuide" aria-labelledby="facilitator-title">
+        <div class="guide-heading"><p class="eyebrow">Facilitator guide</p><h2 id="facilitator-title">Lead the conversation, not the answers.</h2></div>
+        <div class="guide-grid">
+          <article><h3>Purpose</h3><p>Participants construct the idea that blood-pressure control and cardiovascular health are influenced by connected, modifiable behaviors and health factors in Life’s Essential 8.</p></article>
+          <article><h3>Materials</h3><p>One phone or shared screen per group, plus paper and pens if preferred. Read all prompts aloud for participants who prefer listening.</p></article>
+          <article><h3>Explore · 8 min</h3><p>Ask groups to point to two connected cards. Accept everyday language. Do not ask people to reveal diagnoses, test values, or personal information.</p></article>
+          <article><h3>Invent · 8 min</h3><p>Invite groups to choose “connected habits and health factors.” Emphasize that community conditions and daily life shape what is possible.</p></article>
+          <article><h3>Apply · 10 min</h3><p>Invite a fictional-person plan if privacy feels safer. Encourage one achievable focus area; do not prescribe a behavior or give clinical instructions.</p></article>
+          <article><h3>Share · 4 min</h3><p>Listen for: blood pressure is one part of heart health; areas are connected; one practical next step. Close with appreciation, not judgment.</p></article>
+        </div>
+        <div class="red-team"><h3>Quick quality and safety check</h3><ul><li><b>Truth:</b> Keep discussion to the eight areas named here; do not add health claims.</li><li><b>Access:</b> Read aloud, allow local words, and allow fictional examples.</li><li><b>Feasibility:</b> Use one shared device or paper; the activity works offline after it is opened.</li><li><b>Safety:</b> Keep choices private. Refer personal medical questions to a qualified health worker.</li></ul></div>
+        <details><summary>Evidence note</summary><p>Based on Lloyd-Jones et al., <em>Life’s Essential 8: Updating and Enhancing the American Heart Association’s Construct of Cardiovascular Health</em>, Circulation (2022). The source names diet, physical activity, nicotine exposure, sleep health, body mass index, blood lipids, blood glucose, and blood pressure; it describes them as interacting and notes the role of social and structural context. This activity intentionally does not calculate Life’s Essential 8 scores or offer medical guidance.</p></details>
+      </section>
+    </main>
+    <footer>Built for guided learning · Life’s Essential 8 is an American Heart Association framework.</footer>
+    <script src="app.js"></script>
+  </body>
+</html>
